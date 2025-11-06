@@ -41,4 +41,4 @@ jobs:
           context: ./reactfrontend
           file: ./reactfrontend/frontend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/ansible2-frontend:latest
+          tags: ${{ secrets.DOCKER_USERNAME }}/ansible1-frontend:latest
